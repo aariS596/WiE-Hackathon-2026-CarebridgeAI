@@ -14,7 +14,7 @@ An Arduino-based patient-reporting prototype with an LCD interface and a web das
 
 ## How it works
 
-The Arduino sends pain reports, help requests and sensor readings over serial. The Python bridge reads these events and posts them to the web dashboard's backend.
+The Arduino sends pain reports, help requests and sensor readings over serial monitor. The Python bridge reads these events and posts them to the web dashboard's backend.
 
 ## Code and demo
 
